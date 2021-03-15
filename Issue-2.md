@@ -1,0 +1,1 @@
+https://github.com/httpie/httpie/issues/946
