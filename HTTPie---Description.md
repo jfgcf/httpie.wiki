@@ -8,7 +8,7 @@ The project started in February 2012, and it is growing since. It has a communit
 
 
 # **How important is it?**
-
+HTTPie is important because it provides a CLI way to test, debug, and interact with APIs and HTTP servers.
 
 # **What is it good for?**
 
@@ -16,3 +16,6 @@ HTTPie is designed for testing, debugging, and generally interacting with APIs &
 
 # **What are the technologies involved?**
 HTTPie is developed in Python.
+
+# **Phase of the Project?**
+HTTPie already has several releases, the current stable release is version: 2.4.0, so we consider it being in maintenance/evolution state. The project itself also includes a guideline on how to contribute to it.
