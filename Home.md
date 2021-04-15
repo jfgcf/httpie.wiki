@@ -1,1 +1,1 @@
-Welcome to the httpie wiki!
+[Project Description](https://github.com/jfgcf/httpie/wiki/HTTPie---Description)
