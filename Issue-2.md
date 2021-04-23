@@ -17,8 +17,6 @@ As a user, I want to be able to use certificate files to do authentication so th
 
 ### Related to user and pass file
 
-- .vscode/settings.json
-
 - README.rst
 
 - extras/httpie-completion.bash
