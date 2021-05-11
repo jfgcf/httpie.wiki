@@ -23,8 +23,8 @@ With the new feature the user will have the possibility to present that informat
     "headers":{response headers},
     "body": {response body}
     }
-}```
-
+}
+```
 
 ## Requeriments
 If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can describe it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.
