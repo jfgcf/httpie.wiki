@@ -3,9 +3,26 @@
 ## The issue
 Identify the issue, using the issue system of the project (GitHub, Bitbucket, Track, etc.), study it, and describe it very shortly, compiling the most relevant information you found about it.
 
-We can find the issue on this link https://github.com/httpie/httpie/issues/1007.
+We can find the issue on this link: https://github.com/httpie/httpie/issues/1007.
 
-It asks for a way to capture a full HTTP Request / Response  in a JSON structure like in Postman for example.
+Issue 1007 intends for a new feature to be developed. It refers to the way that the HTTP Request and Response are presented after the request is executed through the command line. Currently, the HTTP Request and Response are presented as follows:
+request headers
+request body
+
+response headers
+response body
+
+With thee new feature the user will have the possibility to present that information in a JSON as follows:
+{"Request":{
+   "headers":{request headers},
+   "body": {request body}
+   },
+ "Response":{
+   "headers":{response headers},
+   "body": {response body}
+   }
+}
+
 
 ## Requeriments
 If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can describe it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.
