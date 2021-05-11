@@ -14,19 +14,16 @@ Issue 1007 intends for a new feature to be developed. It refers to the way that 
 
 With the new feature the user will have the possibility to present that information in a JSON as follows:
 
+``
 {"Request":{
-***"headers":{request headers},
-***  "body": {request body}
-***   },
-***"Response":{
-***  "headers":{response headers},
-***  "body": {response body}
-
-***  }
-
-***
-
-}
+    "headers":{request headers},
+    "body": {request body}
+    },
+  "Response":{
+    "headers":{response headers},
+    "body": {response body}
+    }
+}``
 
 
 ## Requeriments
