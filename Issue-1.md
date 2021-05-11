@@ -30,13 +30,13 @@ As a user, I want to capture the full HTTP request and response in a JSON struct
 The implementation should keep the possibility of presenting only the response by default, presented request and response when flag --verbose is used, and present individually the header or the body of the response.
 
 ## Source code files
-output/streams.py
-output/writer.py
-cli/constants.py
-cli/definition.py
-core.py
-models.py
-extras/httpie-completion.bash
+* output/streams.py
+* output/writer.py
+* cli/constants.py
+* cli/definition.py
+* core.py
+* models.py
+* extras/httpie-completion.bash
 
 ## Design of the fix
 Do a straightforward UML diagram that helps in illustrating how you plan to fix the issue. You may use one or all UML diagrams (classes, sequence, states, etc.)
