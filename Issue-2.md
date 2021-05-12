@@ -29,3 +29,4 @@ As a user, I want to be able to use certificate files to do authentication so th
 
 ## Design of the fix
 Do a straightforward UML diagram that helps in illustrating how you plan to fix the issue. You may use one or all UML diagrams (classes, sequence, states, etc.)
+![Image](https://github.com/jfgcf/httpie/blob/master/httpie/imgs/Auth%20Httpie.png)
