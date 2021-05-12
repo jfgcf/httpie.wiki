@@ -7,7 +7,7 @@ We can find the issue on this link https://github.com/httpie/httpie/issues/946.
 
 It asks if httpie could be able to support certificate/password options as it's current available option (std input to get the password) is not ideal in scripting.
 
-## Requeriments
+## Requirements
 If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can describe it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.
 
 As a user, I want to be able to use certificate files to do authentication so that I don't have to manually input the password.
