@@ -24,7 +24,7 @@ With the new feature the user will have the possibility to present that informat
 }
 ```
 
-## Requeriments
+## Requirements
 As a user, I want to capture the full HTTP request and response in a JSON structure so I can extract the various parts programmatically without parsing the plaintext output.
 
 The implementation should keep the possibility of presenting only the response by default, presented request and response when flag --verbose is used, and present individually the header or the body of the response.
