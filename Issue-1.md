@@ -43,4 +43,4 @@ Do a straightforward UML diagram that helps in illustrating how you plan to fix 
 
 In the image below we see an example of the change influencing the GET method, where besides the original flow (where the user manually enters the User ID and Password) we have a flow where the authentication data is read from a JSON file and the user does not need to manually fill in the authentication data.
 
-
+![](https://github.com/jfgcf/httpie/blob/master/httpie/imgs/diagramCES.png)
