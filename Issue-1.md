@@ -40,3 +40,5 @@ The implementation should keep the possibility of presenting only the response b
 
 ## Design of the fix
 Do a straightforward UML diagram that helps in illustrating how you plan to fix the issue. You may use one or all UML diagrams (classes, sequence, states, etc.)
+
+
