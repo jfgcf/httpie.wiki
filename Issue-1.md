@@ -43,3 +43,13 @@ The image below represents the flow of the system, from the request that is bein
 In the image the actions are being represented in two colors, the green one represents the original flow and activities, and the pinky one represents the new actions that are going to be implemented.
 
 ![](https://github.com/jfgcf/httpie/blob/master/httpie/imgs/diagramCES.png)
+
+Even though it is not represented in the diagram, our fix is also able to use all of the output options which was a requirement. 
+
+Some Examples:
+
+`“http --output-format=json -h example.org”`, only the headers are displayed.
+
+`“http --output-format=json -quiet example.org”`, nothing is printed but the command is executed.
+
+A list of all the other options can be found here: https://httpie.io/docs#output-options
