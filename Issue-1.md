@@ -39,8 +39,7 @@ The implementation should keep the possibility of presenting only the response b
 * extras/httpie-completion.bash
 
 ## Design of the fix
-Do a straightforward UML diagram that helps in illustrating how you plan to fix the issue. You may use one or all UML diagrams (classes, sequence, states, etc.)
-
-In the image below we see an example of the change influencing the GET method, where besides the original flow (where the user manually enters the User ID and Password) we have a flow where the authentication data is read from a JSON file and the user does not need to manually fill in the authentication data.
+The image below represents the flow of the system, from the request that is being sent by the user until the response that the user will get. When the user sends the request with all the flags, one of the flags may be "output-format" that can be =json or =raw. If output-format=raw, then all the system will function as originally would. On the other hand, if output-format=json, then the preparation of the output message will be different, as the system will need to write it as a JSON instead of a list of information.
+In the image the actions are being represented in two colors, the green one represents the original flow and activities, and the pinky one represents the new actions that are going to be implemented.
 
 ![](https://github.com/jfgcf/httpie/blob/master/httpie/imgs/diagramCES.png)
