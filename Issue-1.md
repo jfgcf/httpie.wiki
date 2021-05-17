@@ -44,7 +44,12 @@ These files are related to the creation of output message in JSON format:
 * models.py
 
 ## Design of the fix
-To implement this functionality is necessary to 
+To implement this functionality is necessary to, first, understand the code that is already written and perceive where each functionality is being implemented.
+At first, it is necessary to find where all flags are being defined and define the new ones as well as establish the default values for the new parameters.
+
+Then, we will need to understand where the verification regarding the parameters/flags received by the system is being done and check if "--output-format=json" is one of the parameters received.
+
+In case the parameter "--output-format=json" is received, it is necessary to configure the output message so that it will be presented in a JSON format when it is printed out in the console.
 
 The image below represents the flow of the system, from the request that is being sent by the user until the response that the user will get. When the user sends the request with all the flags, one of the flags may be "output-format" that can be =json or =raw. If output-format=raw, then all the system will function as originally would. On the other hand, if output-format=json, then the preparation of the output message will be different, as the system will need to write it as a JSON instead of a list of information.
 In the image the actions are being represented in two colors, the green one represents the original flow and activities, and the pinky one represents the new actions that are going to be implemented.
@@ -61,9 +66,12 @@ Some Examples:
 
 A list of all the other options can be found here: https://httpie.io/docs#output-options
 
-## Fix Source Code
 
-The following method is the one used to return the output message in json format to the stream writer method that will write the message in the console.
+
+New models were needed to represent the request and response as the way they are displayed is different.
+For example, in the raw format, each header from the response will be separated with "\n" but in the JSON format the headers are separated with ","
+
+The following method is the one used to return the output message in JSON format to the stream writer method that will write the message in the console.
  
 ```
 def __iter__(self) -> Iterable[bytes]:
