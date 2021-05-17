@@ -44,6 +44,8 @@ These files are related to the creation of output message in JSON format:
 * models.py
 
 ## Design of the fix
+To implement this functionality is necessary to 
+
 The image below represents the flow of the system, from the request that is being sent by the user until the response that the user will get. When the user sends the request with all the flags, one of the flags may be "output-format" that can be =json or =raw. If output-format=raw, then all the system will function as originally would. On the other hand, if output-format=json, then the preparation of the output message will be different, as the system will need to write it as a JSON instead of a list of information.
 In the image the actions are being represented in two colors, the green one represents the original flow and activities, and the pinky one represents the new actions that are going to be implemented.
 
@@ -112,4 +114,4 @@ def __iter__(self) -> Iterable[bytes]:
 This method will verify if the user intends to get the request and response, just the request or just the response, or even just the header or the body of the response. Also, it will return parts of the json depending on what the user wants.
 
 ## Submit the Fix
-The implementation was submitted as a pull request to the HTTPie project on GitHub. The pull request can be bound at https://github.com/httpie/httpie/pull/1064.
+The implementation was submitted as a pull request to the HTTPie project on GitHub. The pull request can be found at https://github.com/httpie/httpie/pull/1064.
