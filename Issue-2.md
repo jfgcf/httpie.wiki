@@ -3,11 +3,15 @@
 ## The issue
 We can find the issue on this link https://github.com/httpie/httpie/issues/946.
 
-It asks if httpie could be able to support certificate/password options as it's current available option (std input to get the password) is not ideal in scripting.
+The problem lies in the fact that when the connection depends on a user and password to be made, HTTPie displays a prompt for the user to enter the password (there is an option to enter the user in advance) to proceed with the connection.
+
+However, to use HTTPie in scripting environments (to use this tool in an automated way), it is necessary to be able to enter the user and password in advance, thus avoiding the intervention of a user during execution.
+
+The issue does not make it clear which password file types should be supported (and questions about this were not answered by the project team), so we adopted the strategy of providing in this first development the possibility to inform the user and password in a JSON plain text file.
 
 ## Requirements
 
-As a user, I want to be able to use certificate files to do authentication so that I don't have to manually input the password.
+Allow the User and Password definition process to be parameterized (informed automatically at runtime) to facilitate the execution of the program by automated processes.
 
 ## Source code files
 ### Related to user and pass file
