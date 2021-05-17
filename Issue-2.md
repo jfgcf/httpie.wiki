@@ -122,7 +122,5 @@ def _process_auth(self):
 ...
 ```
 
-This method will verify if the user intends to get the request and response, just the request or just the response, or even just the header or the body of the response. Also, it will return parts of the json depending on what the user wants.
-
 ## Submit the Fix
 The implementation was submitted as a pull request to the HTTPie project on GitHub. The pull request can be found at https://github.com/httpie/httpie/pull/1064.
