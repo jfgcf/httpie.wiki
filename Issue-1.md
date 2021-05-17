@@ -60,6 +60,9 @@ Some Examples:
 A list of all the other options can be found here: https://httpie.io/docs#output-options
 
 ## Fix Source Code
+
+The following method is the one used to return the output message in json format to the stream writer method that will write the message in the console.
+ 
 ```
 def __iter__(self) -> Iterable[bytes]:
         """Return an iterator over `self.msg`."""
@@ -105,6 +108,8 @@ def __iter__(self) -> Iterable[bytes]:
         yield b'}\n'
         yield b'}'
 ```
+
+This method will verify if the user intends to get the request and response, just the request or just the response, or even just the header or the body of the response. Also, it will return parts of the json depending on what the user wants.
 
 ## Submit the Fix
 The implementation was submitted as a pull request to the HTTPie project on GitHub. The pull request can be bound at https://github.com/httpie/httpie/pull/1064.
