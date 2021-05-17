@@ -27,16 +27,21 @@ With the new feature the user will have the possibility to present that informat
 ## Requirements
 As a user, I want to capture the full HTTP request and response in a JSON structure so I can extract the various parts programmatically without parsing the plaintext output.
 
-The implementation should keep the possibility of presenting only the response by default, presented request and response when flag --verbose is used, and present individually the header or the body of the response.
+The implementation should keep the possibility of presenting only the response by default, present the request and response when flag --verbose is used, and present individually the header or the body of the response, as it would be in case of the default format.
 
 ## Source code files
+
+The files that will be necessary to edit in order to implement this issue are the following:
+These files are related to the command line parameters:
+* cli/definition.py
+* cli/constants.py
+* extras/httpie-completion.bash
+
+These files are related to the creation of output message in JSON format:
 * output/streams.py
 * output/writer.py
-* cli/constants.py
-* cli/definition.py
 * core.py
 * models.py
-* extras/httpie-completion.bash
 
 ## Design of the fix
 The image below represents the flow of the system, from the request that is being sent by the user until the response that the user will get. When the user sends the request with all the flags, one of the flags may be "output-format" that can be =json or =raw. If output-format=raw, then all the system will function as originally would. On the other hand, if output-format=json, then the preparation of the output message will be different, as the system will need to write it as a JSON instead of a list of information.
@@ -53,3 +58,52 @@ Some Examples:
 `“http --output-format=json -quiet example.org”`, nothing is printed but the command is executed.
 
 A list of all the other options can be found here: https://httpie.io/docs#output-options
+
+## Fix Source Code
+`def __iter__(self) -> Iterable[bytes]:
+        """Return an iterator over `self.msg`."""
+        yield b'{\n\t'
+        if self.with_headers_req:
+            yield b'"Request": '
+            yield b'{\n\t\t'
+            yield b'"headers": '
+            yield b'{'
+            yield self.get_headers_req()
+            yield b'}'
+        if self.with_body_req:
+            yield b',\n\t\t'
+            yield b'"body": '
+            try:
+                for chunk in self.iter_body_req():
+                    yield chunk
+                    if self.on_body_chunk_downloaded:
+                        self.on_body_chunk_downloaded(chunk)
+            except DataSuppressedError as e:
+                yield e.message
+        if self.with_headers_req:
+            yield b'\n\t'
+            yield b'},\n\t'
+        yield b'"Response": '
+        yield b'{\n\t\t'
+        if self.with_headers_res:
+            yield b'"headers": '
+            yield b'{'
+            yield self.get_headers_res()
+            yield b'},\n\t\t'
+        if self.with_body_res:
+            yield b'"body": '
+            try:
+                for chunk in self.iter_body_res():
+                    yield chunk
+                    if self.on_body_chunk_downloaded:
+                        self.on_body_chunk_downloaded(chunk)
+            except DataSuppressedError as e:
+                yield e.message
+            
+        yield b'\n\t'
+        yield b'}\n'
+        yield b'}'
+`
+
+## Submit the Fix
+The implementation was submitted as a pull request to the HTTPie project on GitHub. The pull request can be bound at https://github.com/httpie/httpie/pull/1064.
