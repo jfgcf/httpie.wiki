@@ -60,7 +60,8 @@ Some Examples:
 A list of all the other options can be found here: https://httpie.io/docs#output-options
 
 ## Fix Source Code
-`def __iter__(self) -> Iterable[bytes]:
+```
+def __iter__(self) -> Iterable[bytes]:
         """Return an iterator over `self.msg`."""
         yield b'{\n\t'
         if self.with_headers_req:
@@ -103,7 +104,7 @@ A list of all the other options can be found here: https://httpie.io/docs#output
         yield b'\n\t'
         yield b'}\n'
         yield b'}'
-`
+```
 
 ## Submit the Fix
 The implementation was submitted as a pull request to the HTTPie project on GitHub. The pull request can be bound at https://github.com/httpie/httpie/pull/1064.
