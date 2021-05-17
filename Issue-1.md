@@ -43,7 +43,8 @@ These files are related to the creation of output message in JSON format:
 * core.py
 * models.py
 
-## Design of the fix
+## Design the fix and implementation
+
 To implement this functionality is necessary to, first, understand the code that is already written and perceive where each functionality is being implemented.
 At first, it is necessary to find where all flags are being defined and define the new ones as well as establish the default values for the new parameters.
 
