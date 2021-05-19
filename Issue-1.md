@@ -24,6 +24,26 @@ With the new feature the user will have the possibility to present that informat
 }
 ```
 
+### Demonstration on solution:
+
+Default Request:
+
+![default_request](https://github.com/jfgcf/httpie/blob/master/httpie/imgs/default_request.PNG)
+
+Default Request Header Only:
+
+![Default_Header](https://github.com/jfgcf/httpie/blob/master/httpie/imgs/default_request_header.PNG)
+
+Json Request: 
+
+![Json_Request](https://github.com/jfgcf/httpie/blob/master/httpie/imgs/json_request.PNG)
+
+Json Request Header Only: 
+
+![Json_Header](https://github.com/jfgcf/httpie/blob/master/httpie/imgs/json_request_header.PNG)
+
+
+
 ## Requirements
 As a user, I want to capture the full HTTP request and response in a JSON structure so I can extract the various parts programmatically without parsing the plaintext output.
 
