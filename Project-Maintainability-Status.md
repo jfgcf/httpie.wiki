@@ -16,6 +16,8 @@ The documentation is divided into:
 * CHANGELOG.rst: Contains the changes made, categorized by date.
 * CONTRIBUTING.rst: Contains instructions for being a contributor to the project, including initial project setup instructions.
 
+The documentation is well constructed and is kept up to date.
+
 ## Source Code
 
 ## Community support
