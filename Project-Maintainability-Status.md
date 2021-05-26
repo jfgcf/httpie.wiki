@@ -21,3 +21,7 @@ The documentation is well constructed and is kept up to date.
 ## Source Code
 
 ## Community support
+
+### Community
+
+### Support
