@@ -6,6 +6,8 @@ We chose 3 categories related to maintainability and scored each from 1 to 5.
 
 ## Documentation
 
+### Rate: 5/5
+
 The project has extensive documentation located within the project files themselves (root folder).
 
 The documentation is divided into:
