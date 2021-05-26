@@ -1,9 +1,21 @@
-Documentation
+# Project Maintainability Status
 
-source-code
+This page evaluates the maintainability status of [HTTPie](https://github.com/httpie/httpie).
 
-Community support
+We chose 3 categories related to maintainability and scored each from 1 to 5.
 
-cost/effort to add features
-...
-...
+## Documentation
+
+The project has extensive documentation located within the project files themselves (root folder).
+
+The documentation is divided into:
+
+* README.rst: Contains in detail each functionality, call and parameters supported by the app.
+* CHANGELOG.rst: Contains the changes made, categorized by date.
+* CONTRIBUTING.rst: Contains instructions for being a contributor to the project, including initial project setup instructions.
+
+Translated with www.DeepL.com/Translator (free version)
+
+## Source Code
+
+## Community support
