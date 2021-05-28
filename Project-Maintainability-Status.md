@@ -22,7 +22,7 @@ The documentation is well constructed and is kept up to date as every new contri
 ### Rate: 4/5
 At first glance, the code seemed difficult and complex. However, as we analyzed it more closely we come to the conclusion that the code itself and the functions being used are quite easy and intuitive to understand. Therefore, the development of the new features turned out to be a simple process.
 
-In terms of source code, we think that the code is well written and commented.
+In terms of source code, we think that the code is well written and commented as it was easy to find what we needed to complete our issies
 
 The code distribution is done in files that define well the purpose of each module of the system.
 
