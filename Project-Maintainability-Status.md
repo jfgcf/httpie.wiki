@@ -37,7 +37,7 @@ The project also has many pull requests, more than 200.
 
 ### Communication
 ### Rate: 3/5
-Regarding the communication, even though there are a lot of issues with comments from the maintainers and the community in general, our personal experience with the communication is not so good, as we asked some questions about the issues we were solving and never get an answer.
+Regarding the communication, even though there are a lot of issues with comments from the maintainers and the community in general, our personal experience with the communication is not so good, as we asked some questions about the issues we were solving and never got an answer.
 
 ## Conclusions
 As we forked the repository quite early, while developing our issues, later pull-requests were accepted, which were not merged into our project.
