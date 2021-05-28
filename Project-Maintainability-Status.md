@@ -13,7 +13,7 @@ The project has extensive documentation located within the project files themsel
 The documentation is divided into:
 
 * README.rst: Contains in detail each functionality, call, and parameters supported by the app.
-* CHANGELOG.rst: Contains the changes made, categorized by date.
+* CHANGELOG.rst: Contains the changes made, categorized by date and version.
 * CONTRIBUTING.rst: Contains instructions for being a contributor to the project, including initial project setup instructions.
 
 The documentation is well constructed and is kept up to date.
